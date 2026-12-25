@@ -1,9 +1,11 @@
 # Hi, I'm Mcoder-dev 👨‍💻🙂
 
-Mcoder-dev is a software engineer and ML tinkerer who cares about making open-source more approachable, building helpful tech, and showing up in community spaces. While he is a senior web-dev in web/dev tooling, their public Hugging Face footprint leans toward PyTorch, code datasets, and open-weight LLM experiments.
+Hey there! I am a (self-proclaimed) very fun developer that likes finetuning AI models. I also really like coding and LLMs.
+Follow me if you like my work. Or even if you don't...
+
+Thanks for visiting! See you soon!
 
 * Hugging Face: huggingface.co/Monster-Code
 * GitHub: github.com/mcoder-dev
 
-<img width="200" height="140" alt="Make_him_be_running_b5dc7c33" src="https://github.com/user-attachments/assets/066d1875-b988-4826-8a49-9b184247b583" />
 

@@ -2,7 +2,7 @@
 
 # Hi, I'm Monster-Code 👋
 
-**I combine code and ML to make sick stuff — browser-native AI apps, Linux tooling, and a steady stream of open-source PRs.**
+**I combine code and ML to make sick stuff — browser-native AI apps, tiny table-tennis models, and a steady stream of open-source PRs.**
 
 Open-source contributor & AI tinkerer &nbsp;·&nbsp; United States
 
@@ -28,11 +28,11 @@ Open-source contributor & AI tinkerer &nbsp;·&nbsp; United States
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🐧&nbsp;<a href="https://github.com/mcoder-dev/github-desktop-linux">GitHub Desktop for Linux</a></h3>
-      <p>GitHub Desktop packaged for the distros it officially skips — Debian, Ubuntu and Fedora, with .deb and .rpm builds.</p>
+      <h3><img src="topspinlm.png" alt="TopspinLM icon" width="26" height="26">&nbsp;<a href="https://github.com/mcoder-dev/topspin-lm">TopspinLM</a></h3>
+      <p>A 350K-parameter transformer (and a 72K MLP) that learns 3-D table tennis — 89% return rate on held-out serves, trained in one Colab notebook. Play it in your browser with <code>play.html</code>: models embedded, pure JS.</p>
       <p>
-        <a href="https://github.com/mcoder-dev/github-desktop-linux/stargazers"><img src="https://img.shields.io/github/stars/mcoder-dev/github-desktop-linux?style=flat-square&label=%E2%98%85&color=0969da" alt="GitHub stars"></a>
-        <img src="https://img.shields.io/badge/Shell-57606a?style=flat-square" alt="Language: Shell">
+        <a href="https://github.com/mcoder-dev/topspin-lm/stargazers"><img src="https://img.shields.io/github/stars/mcoder-dev/topspin-lm?style=flat-square&label=%E2%98%85&color=0969da" alt="GitHub stars"></a>
+        <img src="https://img.shields.io/badge/Python-57606a?style=flat-square" alt="Language: Python">
       </p>
     </td>
   </tr>
@@ -84,7 +84,7 @@ Open-source contributor & AI tinkerer &nbsp;·&nbsp; United States
     <td width="33%" valign="top" align="center">
       <h3>🛠️</h3>
       <b>Apps & tooling</b>
-      <p>React + Supabase product work, Linux packaging, and CI that keeps repos healthy.</p>
+      <p>React + Supabase product work, browser demos, and CI that keeps repos healthy.</p>
     </td>
   </tr>
 </table>
